@@ -4,9 +4,10 @@ A revision helper that answers questions from uploaded lecture PDFs, shows the p
 
 I built it because general chatbots can answer outside my course's scope, and it is hard to keep track of my mistakes after each study session. Study Buddy sends the model only the lectures I choose, asks it to stay within them, and shows a quote and page label I can check. I can then save any question to a local mistake bank with one click.
 
-![Asking a question and getting a sourced answer](screenshot-1.png)
+![Study-Buddy web interface](screenshot-1.png)
 
-![Saving a question to the mistake bank](screenshot-2.png)
+![Asking ](screenshot-2.png)
+
 
 ## What it does
 
