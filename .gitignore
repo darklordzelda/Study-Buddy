@@ -1,0 +1,6 @@
+.streamlit/secrets.toml
+materials/
+mistake_bank.md
+__pycache__/
+.venv/
+.DS_Store
