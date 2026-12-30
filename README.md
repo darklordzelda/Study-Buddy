@@ -6,8 +6,9 @@ I built it because general chatbots can answer outside my course's scope, and it
 
 ![Study-Buddy web interface](screenshot-1.png)
 
-![Asking ](screenshot-2.png)
+![Asking a question and getting a sourced answer](screenshot-2.png)
 
+![Mistake Bank](screenshot-3.png)
 
 ## What it does
 
