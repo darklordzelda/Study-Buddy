@@ -2,7 +2,7 @@
 
 A revision helper that answers questions from uploaded lecture PDFs, shows the page and quote behind each answer, and saves questions to a mistake bank for later review.
 
-I built it because general chatbots can answer outside my course's scope, and it is hard to keep track of my mistakes after each study session. Study Buddy sends the model only the lectures I choose, asks it to stay within them, and shows a quote and page label I can check. I can then save any question to a local mistake bank with one click.
+I built it because general chatbots sometimes answer outside my course's scope if without specific guidelines sent with prompt, even if the scope is specified it could still be lost in long context. Furthermore, it is hard to keep track of mistakes after each study session. Study Buddy sends the model only the lectures I choose, asks it to stay within them without requiring user to mention it every time, and shows a quote and page label I can check. I can then save any question to a local mistake bank with one click.
 
 ![Study-Buddy web interface](screenshot-1.png)
 
@@ -68,4 +68,4 @@ Lecture files and API keys are not included in this repository.
 
 ## About this project
 
-This is my first self-started project. I built it largely with help from Claude, an AI assistant, working through the code piece by piece so that I understand it and can keep improving it.
+This is my first self-started project. I built it largely with help from Claude working through the code so that to ensure I do have understanding on my code and is able to keep improving it.
